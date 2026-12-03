@@ -1,0 +1,2688 @@
+[
+  {
+    "chapter": "第一章",
+    "number": 1,
+    "type": "判断题",
+    "question": "体育运动是“加强生命活动、延缓人体衰老、促进人类进化”的有效手段，是影响人体发展的唯一因素。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 2,
+    "type": "判断题",
+    "question": "世界卫生组织（WHO）将健康定义为“生理健康、心理健康、社会适应和道德完善”的良好状态。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 3,
+    "type": "判断题",
+    "question": "人体的健康状况主要受先天遗传和后天环境因素影响，其中行为与生活方式是影响个体健康最为重要因素，约占17%。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 4,
+    "type": "判断题",
+    "question": "体育运动可使心肌纤维变粗，心肌增厚，心脏收缩力和容量增大，有效预防心血管疾病的发生。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 5,
+    "type": "单选题",
+    "question": "在体育教育过程中，必须始终坚持“（ ）”的教育理念。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "安全第一，健康第一"
+      },
+      {
+        "letter": "B",
+        "text": "健康第一，安全第一"
+      },
+      {
+        "letter": "C",
+        "text": "健康第一，安全第二"
+      },
+      {
+        "letter": "D",
+        "text": "运动第一，健康第一"
+      },
+      {
+        "letter": "E",
+        "text": "安全第一，健康第二"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "健康第一，安全第一"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 6,
+    "type": "单选题",
+    "question": "《健康中国2030》纲要提出：实施青少年体育活动促进计划，培育青少年体育爱好，基本实现青少年熟练掌握（ ）项以上体育运动技能，确保学生校内每天体育活动时间不少于（ ）小时。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "2，2"
+      },
+      {
+        "letter": "B",
+        "text": "1，3"
+      },
+      {
+        "letter": "C",
+        "text": "2，1"
+      },
+      {
+        "letter": "D",
+        "text": "1，2"
+      },
+      {
+        "letter": "E",
+        "text": "1，1"
+      }
+    ],
+    "answer": [
+      "E"
+    ],
+    "answer_texts": [
+      "1，1"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 7,
+    "type": "多选题",
+    "question": "体育运动是改变身体健康状态的关键因素，主要促进“（ ）”。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "环境适应"
+      },
+      {
+        "letter": "B",
+        "text": "心理健康"
+      },
+      {
+        "letter": "C",
+        "text": "生理健康"
+      },
+      {
+        "letter": "D",
+        "text": "身体健康"
+      },
+      {
+        "letter": "E",
+        "text": "个体健康"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "E"
+    ],
+    "answer_texts": [
+      "环境适应",
+      "心理健康",
+      "生理健康",
+      "个体健康"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 8,
+    "type": "多选题",
+    "question": "运动缺乏是指“（ ）”。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "最大摄氧量偏低"
+      },
+      {
+        "letter": "B",
+        "text": "每次运动不足30分钟"
+      },
+      {
+        "letter": "C",
+        "text": "运动强度偏低"
+      },
+      {
+        "letter": "D",
+        "text": "每周运动不足3次"
+      },
+      {
+        "letter": "E",
+        "text": "运动心率偏低"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "每次运动不足30分钟",
+      "运动强度偏低",
+      "每周运动不足3次",
+      "运动心率偏低"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 9,
+    "type": "多选题",
+    "question": "全面加强和改进学校体育教育，构建具有浙大特色的“三全体育”教育教学生态课程体系，三全是指“（ ）”。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "全成员"
+      },
+      {
+        "letter": "B",
+        "text": "全过程"
+      },
+      {
+        "letter": "C",
+        "text": "全方位"
+      },
+      {
+        "letter": "D",
+        "text": "全覆盖"
+      },
+      {
+        "letter": "E",
+        "text": "全路径"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_texts": [
+      "全成员",
+      "全过程",
+      "全方位"
+    ]
+  },
+  {
+    "chapter": "第一章",
+    "number": 10,
+    "type": "多选题",
+    "question": "让学生在浙大学习，掌握1-2个运动技能，积极参与体育锻炼与竞赛，形成体育核心素养“（包括 ）”；",
+    "options": [
+      {
+        "letter": "A",
+        "text": "运动安全"
+      },
+      {
+        "letter": "B",
+        "text": "生活方式"
+      },
+      {
+        "letter": "C",
+        "text": "运动能力"
+      },
+      {
+        "letter": "D",
+        "text": "健康行为"
+      },
+      {
+        "letter": "E",
+        "text": "体育品德"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "运动安全",
+      "运动能力",
+      "健康行为",
+      "体育品德"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 1,
+    "type": "判断题",
+    "question": "运动伤害是指体育运动造成人体各系统、器官以及组织在解剖上的破坏或生理上的紊乱。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 2,
+    "type": "判断题",
+    "question": "体育运动是一个自我完善、健全的过程，无需自我克服惰性和战胜困难",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 3,
+    "type": "判断题",
+    "question": "运动负荷是指人体在运动时身体所承受的生理负荷，由运动量和运动负荷两方面决定。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 4,
+    "type": "单选题",
+    "question": "健康而体质较好的人群，靶心率可以控制在（ ）次/分钟",
+    "options": [
+      {
+        "letter": "A",
+        "text": "120～180"
+      },
+      {
+        "letter": "B",
+        "text": "160～180"
+      },
+      {
+        "letter": "C",
+        "text": "140～160"
+      },
+      {
+        "letter": "D",
+        "text": "120～140"
+      },
+      {
+        "letter": "E",
+        "text": "140～200"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "120～180"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 5,
+    "type": "单选题",
+    "question": "运动基础差、准备活动不充分、进食后立即运动和空腹等引起或诱发（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "运动性中暑"
+      },
+      {
+        "letter": "B",
+        "text": "运动性昏厥"
+      },
+      {
+        "letter": "C",
+        "text": "运动性腹痛"
+      },
+      {
+        "letter": "D",
+        "text": "运动性贫血"
+      },
+      {
+        "letter": "E",
+        "text": "运动性疲劳"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "运动性腹痛"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 6,
+    "type": "单选题",
+    "question": "运动伤害按伤情程度分类，分为“轻伤、中等伤、重伤”。中等伤是指受伤后（  ）小时以上不能正常工作或不能按原计划进行运动或局部暂停运动，需治疗的损伤。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "24"
+      },
+      {
+        "letter": "B",
+        "text": "48"
+      },
+      {
+        "letter": "C",
+        "text": "60"
+      },
+      {
+        "letter": "D",
+        "text": "36"
+      },
+      {
+        "letter": "E",
+        "text": "12"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "24"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 7,
+    "type": "单选题",
+    "question": "体育运动是对机体产生适当刺激，每次刺激都能产生一定的作用痕迹，这种痕迹积累使机体结构和机能达到新的适应，以不断增强（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "体能"
+      },
+      {
+        "letter": "B",
+        "text": "健康"
+      },
+      {
+        "letter": "C",
+        "text": "品质"
+      },
+      {
+        "letter": "D",
+        "text": "体质"
+      },
+      {
+        "letter": "E",
+        "text": "机能"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "answer_texts": [
+      "体质"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 8,
+    "type": "多选题",
+    "question": "整理活动（也称放松运动和恢复运动）是指在体育运动后所采用的一系列放松练习，如（ ）等，以放松肌肉，消除疲劳，恢复体能为目的。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "按摩"
+      },
+      {
+        "letter": "B",
+        "text": "慢走"
+      },
+      {
+        "letter": "C",
+        "text": "疾跑"
+      },
+      {
+        "letter": "D",
+        "text": "温水浴"
+      },
+      {
+        "letter": "E",
+        "text": "拉伸"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "按摩",
+      "慢走",
+      "温水浴",
+      "拉伸"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 9,
+    "type": "多选题",
+    "question": "踝关节扭伤较常见，尤其外侧副韧带损伤。多数是由间接外力所致。在田径、足球、篮球、户外运动等项目中，因（ ）等发生扭伤。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "局部劳累"
+      },
+      {
+        "letter": "B",
+        "text": "技术不正确"
+      },
+      {
+        "letter": "C",
+        "text": "抬脚过高"
+      },
+      {
+        "letter": "D",
+        "text": "用力过大"
+      },
+      {
+        "letter": "E",
+        "text": "场地不平整"
+      }
+    ],
+    "answer": [
+      "B",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "技术不正确",
+      "用力过大",
+      "场地不平整"
+    ]
+  },
+  {
+    "chapter": "第二章",
+    "number": 10,
+    "type": "多选题",
+    "question": "运动后，不宜（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "不宜立马洗澡"
+      },
+      {
+        "letter": "B",
+        "text": "不宜饮酒吸烟"
+      },
+      {
+        "letter": "C",
+        "text": "不宜大量饮水"
+      },
+      {
+        "letter": "D",
+        "text": "不宜蹲坐休息"
+      },
+      {
+        "letter": "E",
+        "text": "不宜立即进食"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "不宜立马洗澡",
+      "不宜饮酒吸烟",
+      "不宜大量饮水",
+      "不宜蹲坐休息",
+      "不宜立即进食"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 1,
+    "type": "判断题",
+    "question": "一般情况下，在运动中感到有点心跳、略微呼吸急促、周身微热、面色微红、稍稍出汗，表明运动过量了。（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 2,
+    "type": "判断题",
+    "question": "长期坚持锻炼的人，肌肉逐渐发达起来，体重有所增加。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 3,
+    "type": "判断题",
+    "question": "机体良好时，肌力不断增加或稳定在一定水平上，如果肌力明显下降则说明运动过度，产生过度疲劳。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 4,
+    "type": "单选题",
+    "question": "自我监督表中的某些内容记录，可以一周或半月测一次的有（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "睡眠"
+      },
+      {
+        "letter": "B",
+        "text": "体重"
+      },
+      {
+        "letter": "C",
+        "text": "食欲"
+      },
+      {
+        "letter": "D",
+        "text": "晨脉"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "体重"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 5,
+    "type": "单选题",
+    "question": "脉搏是（ ）指标。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "呼吸系统"
+      },
+      {
+        "letter": "B",
+        "text": "心血管系统"
+      },
+      {
+        "letter": "C",
+        "text": "消化系统"
+      },
+      {
+        "letter": "D",
+        "text": "运动系统"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "心血管系统"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 6,
+    "type": "单选题",
+    "question": "肺活量的大小在一定程度上表现出（ ）的好坏。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "呼吸功能"
+      },
+      {
+        "letter": "B",
+        "text": "消化功能"
+      },
+      {
+        "letter": "C",
+        "text": "运动功能"
+      },
+      {
+        "letter": "D",
+        "text": "神经功能"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "呼吸功能"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 7,
+    "type": "单选题",
+    "question": "反映中枢神经系统是否疲劳的较敏感指标是（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "排汗量"
+      },
+      {
+        "letter": "B",
+        "text": "心情"
+      },
+      {
+        "letter": "C",
+        "text": "食欲"
+      },
+      {
+        "letter": "D",
+        "text": "睡眠"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "食欲"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 8,
+    "type": "多选题",
+    "question": "自我监督表中的某些内容记录，必须每天填写的有（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "食欲"
+      },
+      {
+        "letter": "B",
+        "text": "晨脉"
+      },
+      {
+        "letter": "C",
+        "text": "睡眠"
+      },
+      {
+        "letter": "D",
+        "text": "体重"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_texts": [
+      "食欲",
+      "晨脉",
+      "睡眠"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 9,
+    "type": "多选题",
+    "question": "自我医务监督表记录,可记录的各项指标为（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "机体对运动的反应"
+      },
+      {
+        "letter": "B",
+        "text": "运动中的体会收获"
+      },
+      {
+        "letter": "C",
+        "text": "运动强度"
+      },
+      {
+        "letter": "D",
+        "text": "运动的内容、时间"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "机体对运动的反应",
+      "运动中的体会收获",
+      "运动强度",
+      "运动的内容、时间"
+    ]
+  },
+  {
+    "chapter": "第三章",
+    "number": 10,
+    "type": "多选题",
+    "question": "以下哪些表明运动量是适宜的（      ）？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "睡眠、食欲良好"
+      },
+      {
+        "letter": "B",
+        "text": "锻炼后有微汗"
+      },
+      {
+        "letter": "C",
+        "text": "第二天体力充沛，渴望锻炼"
+      },
+      {
+        "letter": "D",
+        "text": "稍感疲乏、肌肉酸痛，但休息后会很快消失"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "睡眠、食欲良好",
+      "锻炼后有微汗",
+      "第二天体力充沛，渴望锻炼",
+      "稍感疲乏、肌肉酸痛，但休息后会很快消失"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 1,
+    "type": "判断题",
+    "question": "擦伤是指机体表面与粗糙的物体相互摩擦而引起的皮肤表层损伤。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 2,
+    "type": "判断题",
+    "question": "轻度撕裂伤的处理方法是先压迫止血，用生理盐水清洗消毒创口处理后，用红药水涂抹或创可贴粘合即可。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 3,
+    "type": "判断题",
+    "question": "闭合性踝关节扭伤的症状表现为疼痛、肿胀和伤口出血。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 4,
+    "type": "判断题",
+    "question": "单纯性挫伤(无出血现象)只在损伤部位有疼痛 、肿胀、皮下出血 ,皮肤变得青紫，但不影响活动。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 5,
+    "type": "单选题",
+    "question": "因意外事故所致严重撕裂伤，如肌腱断裂、头皮广泛撕脱等，创面很大，处理过程复杂，一旦发生，现场难以处理，一面（ ），一面组织送医院冶疗。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "包扎"
+      },
+      {
+        "letter": "B",
+        "text": "缝合伤口"
+      },
+      {
+        "letter": "C",
+        "text": "止血"
+      },
+      {
+        "letter": "D",
+        "text": "清洗消毒"
+      },
+      {
+        "letter": "E",
+        "text": "清除异物"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "止血"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 6,
+    "type": "单选题",
+    "question": "关节脱位就是关节不在正常的位置上，所引起的关节不能活动、疼痛、肿胀，常由于外力的原因造成。最为常见的是（ ）关节脱位。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "肘"
+      },
+      {
+        "letter": "B",
+        "text": "腕"
+      },
+      {
+        "letter": "C",
+        "text": "肩"
+      },
+      {
+        "letter": "D",
+        "text": "膝"
+      },
+      {
+        "letter": "E",
+        "text": "踝"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "肩"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 7,
+    "type": "多选题",
+    "question": "急性轻微腰扭伤可（ ）治疗。较严重的应让患者平卧，一般不应立即搬动，如果疼痛剧烈，应用担架抬送医院诊治。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "按摩"
+      },
+      {
+        "letter": "B",
+        "text": "热敷"
+      },
+      {
+        "letter": "C",
+        "text": "针炙"
+      },
+      {
+        "letter": "D",
+        "text": "理疗"
+      },
+      {
+        "letter": "E",
+        "text": "冷敷"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "按摩",
+      "热敷",
+      "针炙",
+      "理疗"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 8,
+    "type": "多选题",
+    "question": "常见的运动性炎症有（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "滑囊炎"
+      },
+      {
+        "letter": "B",
+        "text": "腱鞘炎"
+      },
+      {
+        "letter": "C",
+        "text": "咽喉炎"
+      },
+      {
+        "letter": "D",
+        "text": "胃肠炎"
+      },
+      {
+        "letter": "E",
+        "text": "骨膜炎"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "answer_texts": [
+      "滑囊炎",
+      "腱鞘炎",
+      "骨膜炎"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 9,
+    "type": "多选题",
+    "question": "一旦出现骨折，切勿随意移动伤肢，而应先用夹板或其他代用品固定伤肢，动作要（ ），不要乱拉乱攥，以免造成错位，影响恢复。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "迅速"
+      },
+      {
+        "letter": "B",
+        "text": "缓慢"
+      },
+      {
+        "letter": "C",
+        "text": "敏捷"
+      },
+      {
+        "letter": "D",
+        "text": "轻柔"
+      },
+      {
+        "letter": "E",
+        "text": "连忙"
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "answer_texts": [
+      "缓慢",
+      "轻柔"
+    ]
+  },
+  {
+    "chapter": "第四章",
+    "number": 10,
+    "type": "多选题",
+    "question": "骨折复位后，常用的固定方法有：（         ），这些固定方法称外固定。如果通过手术切开用钢板、钢针、髓内针、螺丝钉等固定，则称内固定。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "牵引制动固定"
+      },
+      {
+        "letter": "B",
+        "text": "石膏绷带固定"
+      },
+      {
+        "letter": "C",
+        "text": "支架固定"
+      },
+      {
+        "letter": "D",
+        "text": "夹板固定"
+      },
+      {
+        "letter": "E",
+        "text": "绷带固定"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "牵引制动固定",
+      "石膏绷带固定",
+      "支架固定",
+      "夹板固定"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 1,
+    "type": "判断题",
+    "question": "运动员破坏正常生活规律，会使疲劳积累,易导致过度训练综合征。（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 2,
+    "type": "判断题",
+    "question": "运动性疲劳可能会出现心悸、心慌、胸闷、心前区不适、心律失常、血压升高、大量出汗等现象。（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 3,
+    "type": "判断题",
+    "question": "在气温较低的情况下进行体育活动，若准备活动不充分，肌肉突然受到寒冷空气或冰凉的水的刺激时，可能发生肌肉痉挛。（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 4,
+    "type": "判断题",
+    "question": "由于生理原因，女运动员更容易患运动性贫血。（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 5,
+    "type": "判断题",
+    "question": "饮食后如立即进行剧烈运动，大量血液就会从胃肠道流向四肢肌肉，造成腹腔内脏器官相对缺血，产生腹部疼痛。（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 6,
+    "type": "单选题",
+    "question": "以下哪些为常见的运动性疾病（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "运动性贫血、骨折"
+      },
+      {
+        "letter": "B",
+        "text": "过度疲劳、踝关节扭伤"
+      },
+      {
+        "letter": "C",
+        "text": "运动性晕厥、溺水"
+      },
+      {
+        "letter": "D",
+        "text": "肌肉痉挛、运动性中暑、运动性腹痛"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "answer_texts": [
+      "肌肉痉挛、运动性中暑、运动性腹痛"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 7,
+    "type": "单选题",
+    "question": "下列因素中哪项最不可能引起运动性疾病（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "青少年运动员增加适量的运动负荷量"
+      },
+      {
+        "letter": "B",
+        "text": "连续参加重大比赛导致运动员身心疲惫"
+      },
+      {
+        "letter": "C",
+        "text": "运动员伤病后过早开始训练或比赛"
+      },
+      {
+        "letter": "D",
+        "text": "在运动训练或锻炼中，由于运动负荷量较大，缺乏必要的间隔和休息"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "青少年运动员增加适量的运动负荷量"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 8,
+    "type": "单选题",
+    "question": "以下哪项为腓肠肌痉挛处理方法？（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "患者就地俯卧，尽量抬起伤肢，屈小腿。急救者扶胫骨上端，一手做局部按摩。"
+      },
+      {
+        "letter": "B",
+        "text": "急救者两手扶于患者肩胛处，适度发力使其上体前屈，待痉挛消除后做局部轻微按摩。"
+      },
+      {
+        "letter": "C",
+        "text": "用力将足趾背伸。"
+      },
+      {
+        "letter": "D",
+        "text": "一手扶踝关节跟腱部，一手握住脚前掌，连续发力使踝关节屈伸，拉长腓肠肌，直到痉挛消除。"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "answer_texts": [
+      "一手扶踝关节跟腱部，一手握住脚前掌，连续发力使踝关节屈伸，拉长腓肠肌，直到痉挛消除。"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 9,
+    "type": "单选题",
+    "question": "在炎热季节进行铁人三项比赛,比较容易发生以下哪个运动性疾病？（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "拉伤"
+      },
+      {
+        "letter": "B",
+        "text": "运动性紧张"
+      },
+      {
+        "letter": "C",
+        "text": "骨折"
+      },
+      {
+        "letter": "D",
+        "text": "运动性中暑"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "answer_texts": [
+      "运动性中暑"
+    ]
+  },
+  {
+    "chapter": "第五章",
+    "number": 10,
+    "type": "单选题",
+    "question": "以下哪种情况与高温无直接关系？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "热痉挛"
+      },
+      {
+        "letter": "B",
+        "text": "热射病"
+      },
+      {
+        "letter": "C",
+        "text": "日射病"
+      },
+      {
+        "letter": "D",
+        "text": "肌肉拉伤"
+      }
+    ],
+    "answer": [
+      "D"
+    ],
+    "answer_texts": [
+      "肌肉拉伤"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 1,
+    "type": "判断题",
+    "question": "一般出血可分为外出血和内出血。内出血就是指血液从损伤的血管流出后，向皮下组织肌肉体腔等注入。外出血是指血液从创口往外流出。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 2,
+    "type": "判断题",
+    "question": "急救包扎一般是从伤处的近心端到远心端进行包扎，包扎的时候尽可能使四肢远端外漏，以便于观察末梢血液的循环情况。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 3,
+    "type": "判断题",
+    "question": "心肺复苏的操作步骤是1.判断有无意识丧失 2.高声呼救 3. 徒手开放气道 4.人工呼吸 5.胸部按压",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 4,
+    "type": "判断题",
+    "question": "在运送时尽可能不摇动伤(病)者的身体。若遇脊椎受伤者,应采用1人抱胸，1人搬腿的双人搬抬法。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 5,
+    "type": "单选题",
+    "question": "在胸部按压时，按压频率至少达到每分钟多少次？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "60次"
+      },
+      {
+        "letter": "B",
+        "text": "40次"
+      },
+      {
+        "letter": "C",
+        "text": "100次"
+      },
+      {
+        "letter": "D",
+        "text": "80次"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "100次"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 6,
+    "type": "单选题",
+    "question": "当一次性出血量超过（ ）时，也就是1200毫升以上，会出现休克甚至会危及到人的生命。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "40%"
+      },
+      {
+        "letter": "B",
+        "text": "30%"
+      },
+      {
+        "letter": "C",
+        "text": "50%"
+      },
+      {
+        "letter": "D",
+        "text": "20%"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "30%"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 7,
+    "type": "多选题",
+    "question": "骨折具有哪些特有体征？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "疼痛"
+      },
+      {
+        "letter": "B",
+        "text": "出现功能障碍"
+      },
+      {
+        "letter": "C",
+        "text": "畸形"
+      },
+      {
+        "letter": "D",
+        "text": "有骨擦音或骨擦感"
+      },
+      {
+        "letter": "E",
+        "text": "肿胀及皮下淤血"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "疼痛",
+      "出现功能障碍",
+      "畸形",
+      "有骨擦音或骨擦感",
+      "肿胀及皮下淤血"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 8,
+    "type": "多选题",
+    "question": "关节脱位的症状和体征有哪些？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "关节功能丧失"
+      },
+      {
+        "letter": "B",
+        "text": "肿胀"
+      },
+      {
+        "letter": "C",
+        "text": "疼痛和压痛"
+      },
+      {
+        "letter": "D",
+        "text": "畸形"
+      },
+      {
+        "letter": "E",
+        "text": "发烧"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "关节功能丧失",
+      "肿胀",
+      "疼痛和压痛",
+      "畸形"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 9,
+    "type": "多选题",
+    "question": "根据病因不同，休克可分为（）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "低血容量性休克"
+      },
+      {
+        "letter": "B",
+        "text": "过敏性休克"
+      },
+      {
+        "letter": "C",
+        "text": "神经源性休克"
+      },
+      {
+        "letter": "D",
+        "text": "心源性休克"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "低血容量性休克",
+      "过敏性休克",
+      "神经源性休克",
+      "心源性休克"
+    ]
+  },
+  {
+    "chapter": "第六章",
+    "number": 10,
+    "type": "多选题",
+    "question": "应用绷带包扎有哪些注意事项？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "包扎得越紧越好，可以止血"
+      },
+      {
+        "letter": "B",
+        "text": "包扎动作应熟练柔和"
+      },
+      {
+        "letter": "C",
+        "text": "一般应从伤处远心端开始，近心端结束"
+      },
+      {
+        "letter": "D",
+        "text": "包扎松紧度要合适"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "包扎动作应熟练柔和",
+      "一般应从伤处远心端开始，近心端结束",
+      "包扎松紧度要合适"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 1,
+    "type": "判断题",
+    "question": "运动康复是指通过运动的方法，综合协调应用各种措施，消除病伤残者身心及社会的功能障碍，使病伤残患者能够回归社会的一种康复手段。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 2,
+    "type": "判断题",
+    "question": "参加康复运动，一般具有较强的主动精神，并且要用坚强的意志品质去克服来自身体内外的困难，去战胜各种疾病，只有充分增强主动意识，才能使参与者达到健身强体、康复和治疗疾病的目的。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 3,
+    "type": "判断题",
+    "question": "康复运动是通过人体的自然活动来达到防治疾病目的，但是会对人体产生副作用。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 4,
+    "type": "判断题",
+    "question": "耐力训练：以中等强度的运动为宜，训练中速度、力量不要太大，但尽可能持续较长时间。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 5,
+    "type": "多选题",
+    "question": "肩关节损伤以（ ）损伤为主。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "桡骨"
+      },
+      {
+        "letter": "B",
+        "text": "冈上肌腱损伤"
+      },
+      {
+        "letter": "C",
+        "text": "尺骨"
+      },
+      {
+        "letter": "D",
+        "text": "肩袖"
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "answer_texts": [
+      "冈上肌腱损伤",
+      "肩袖"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 6,
+    "type": "多选题",
+    "question": "肘关节损伤常见的有（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "“网球肘”"
+      },
+      {
+        "letter": "B",
+        "text": "“标枪肘”"
+      },
+      {
+        "letter": "C",
+        "text": "“羽毛球肘”"
+      },
+      {
+        "letter": "D",
+        "text": "“腱鞘炎”"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_texts": [
+      "“网球肘”",
+      "“标枪肘”",
+      "“羽毛球肘”"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 7,
+    "type": "单选题",
+    "question": "关节活动度是指关节运动时（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "力量的大小"
+      },
+      {
+        "letter": "B",
+        "text": "能够移动的位置"
+      },
+      {
+        "letter": "C",
+        "text": "能够转动的角度"
+      },
+      {
+        "letter": "D",
+        "text": "力臂长短"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "能够转动的角度"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 8,
+    "type": "单选题",
+    "question": "足底筋膜炎也被称为（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "足底痉挛"
+      },
+      {
+        "letter": "B",
+        "text": "骨膜炎"
+      },
+      {
+        "letter": "C",
+        "text": "跑步者足"
+      },
+      {
+        "letter": "D",
+        "text": "平足"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "跑步者足"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 9,
+    "type": "单选题",
+    "question": "肌力训练可以防治肌萎缩，加强关节的动态（）性。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "弹"
+      },
+      {
+        "letter": "B",
+        "text": "力量"
+      },
+      {
+        "letter": "C",
+        "text": "稳定"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "稳定"
+    ]
+  },
+  {
+    "chapter": "第七章",
+    "number": 10,
+    "type": "单选题",
+    "question": "肌肉放松训练，就是在非药物的作用下，通过相应的活动形式使骨骼肌完全处于松弛无收缩的（）状态。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "缩短"
+      },
+      {
+        "letter": "B",
+        "text": "伸长"
+      },
+      {
+        "letter": "C",
+        "text": "静止"
+      },
+      {
+        "letter": "D",
+        "text": "力量"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "伸长"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 1,
+    "type": "判断题",
+    "question": "拓展中的“安全”是一个实实在在的概念，而“风险”是一个模糊而假设的概念。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 2,
+    "type": "判断题",
+    "question": "一般说来野外环境下由于不可控因素的增加，风险出现的几率也会加大，因此野外环境下拓展运动比人工建造的场地拓展运动更危险。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 3,
+    "type": "判断题",
+    "question": "参加高空活动时，觉得戴头盔比较繁琐时，可以不戴。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 4,
+    "type": "单选题",
+    "question": "拓展训练来源于外展训练，最早起源于哪个国家（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "德国"
+      },
+      {
+        "letter": "B",
+        "text": "美国"
+      },
+      {
+        "letter": "C",
+        "text": "英国"
+      },
+      {
+        "letter": "D",
+        "text": "中国"
+      }
+    ],
+    "answer": [
+      "C"
+    ],
+    "answer_texts": [
+      "英国"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 5,
+    "type": "单选题",
+    "question": "户外拓展是一种“户外体验式学习”源于西方英文（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "OUTWARD BOUND"
+      },
+      {
+        "letter": "B",
+        "text": "PPROJECT ADVENTURE"
+      },
+      {
+        "letter": "C",
+        "text": "OUTDOOR"
+      },
+      {
+        "letter": "D",
+        "text": "ADVENTURE EDUCATION"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "OUTWARD BOUND"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 6,
+    "type": "单选题",
+    "question": "动力绳的延展性是（ ）；静力绳的延展性（ ）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "5%-10%；<1%"
+      },
+      {
+        "letter": "B",
+        "text": "6%-8%；<1%"
+      },
+      {
+        "letter": "C",
+        "text": "1%-2%；>1%"
+      },
+      {
+        "letter": "D",
+        "text": "9%-10%；<5%"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "6%-8%；<1%"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 7,
+    "type": "多选题",
+    "question": "户外拓展中的保护性器械主要包括（ ）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "安全带"
+      },
+      {
+        "letter": "B",
+        "text": "保护绳"
+      },
+      {
+        "letter": "C",
+        "text": "头盔"
+      },
+      {
+        "letter": "D",
+        "text": "锁具"
+      },
+      {
+        "letter": "E",
+        "text": "救生衣"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "安全带",
+      "保护绳",
+      "头盔",
+      "锁具"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 8,
+    "type": "多选题",
+    "question": "户外拓展安全原则是指“（ ）”。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "全程监护"
+      },
+      {
+        "letter": "B",
+        "text": "器械备份"
+      },
+      {
+        "letter": "C",
+        "text": "双重保护"
+      },
+      {
+        "letter": "D",
+        "text": "多次复查"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer_texts": [
+      "全程监护",
+      "器械备份",
+      "双重保护",
+      "多次复查"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 9,
+    "type": "多选题",
+    "question": "半身式安全带有（）“环”组成？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "胸环"
+      },
+      {
+        "letter": "B",
+        "text": "腿环"
+      },
+      {
+        "letter": "C",
+        "text": "腰环"
+      },
+      {
+        "letter": "D",
+        "text": "装备环"
+      },
+      {
+        "letter": "E",
+        "text": "攀登环"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "腿环",
+      "腰环",
+      "装备环",
+      "攀登环"
+    ]
+  },
+  {
+    "chapter": "第八章",
+    "number": 10,
+    "type": "多选题",
+    "question": "户外拓展的保护组技术，通常有（）组成？",
+    "options": [
+      {
+        "letter": "A",
+        "text": "副保护"
+      },
+      {
+        "letter": "B",
+        "text": "卫生员"
+      },
+      {
+        "letter": "C",
+        "text": "主保护"
+      },
+      {
+        "letter": "D",
+        "text": "安全员"
+      },
+      {
+        "letter": "E",
+        "text": "收绳员"
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "副保护",
+      "主保护",
+      "安全员",
+      "收绳员"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 1,
+    "type": "判断题",
+    "question": "运动健身的准备部分，也叫“热身”，是一种为正式运动做准备的身体练习。准备活动的内容是各种身体练习，可分为一般性准备活动、专门性准备活动和混合性准备活动。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "对"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 2,
+    "type": "判断题",
+    "question": "健身走、慢跑、骑功率自行车、登山爬楼梯、游泳、篮球、足球、橄榄球等都属于有氧运动。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 3,
+    "type": "判断题",
+    "question": "刚参加体育锻炼时，应该积极选择一些动作技术较高、对运动技能要求较高的运动项目。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "对"
+      },
+      {
+        "letter": "B",
+        "text": "错"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 4,
+    "type": "判断题",
+    "question": "从运动生理学角度分析，每周进行2天体育活动，会有明显的疲劳感。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "错"
+      },
+      {
+        "letter": "B",
+        "text": "对"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "错"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 5,
+    "type": "单选题",
+    "question": "（）是大肌肉群参与的全身性运动，长时间运动时能量消耗多，脂肪参与供能比例制增加，降低体内脂肪含量，是最理想的控制或减轻体重的运动方式。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "有氧运动"
+      },
+      {
+        "letter": "B",
+        "text": "球类运动"
+      },
+      {
+        "letter": "C",
+        "text": "力量练习"
+      },
+      {
+        "letter": "D",
+        "text": "中国传统运动健身方式"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "有氧运动"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 6,
+    "type": "单选题",
+    "question": "呼吸比较急促时的运动心率相当于（）次/分，为中等强度偏上的运动。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "130-140"
+      },
+      {
+        "letter": "B",
+        "text": "150-160"
+      },
+      {
+        "letter": "C",
+        "text": "100-120"
+      },
+      {
+        "letter": "D",
+        "text": "90-100"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "answer_texts": [
+      "130-140"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 7,
+    "type": "多选题",
+    "question": "一般常有的监控运动强度的简易指标有（）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "运动中心率"
+      },
+      {
+        "letter": "B",
+        "text": "运动中自我感觉"
+      },
+      {
+        "letter": "C",
+        "text": "运动的呼吸变化"
+      },
+      {
+        "letter": "D",
+        "text": "运动中出汗量"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer_texts": [
+      "运动中心率",
+      "运动中自我感觉",
+      "运动的呼吸变化"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 8,
+    "type": "多选题",
+    "question": "中国传统运动健身方式有哪些突出的健身效果（）。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "提高呼吸功能"
+      },
+      {
+        "letter": "B",
+        "text": "调节心理状态"
+      },
+      {
+        "letter": "C",
+        "text": "提高柔韧性"
+      },
+      {
+        "letter": "D",
+        "text": "提高心血管、免疫功能"
+      },
+      {
+        "letter": "E",
+        "text": "提高平衡能力"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "提高呼吸功能",
+      "调节心理状态",
+      "提高柔韧性",
+      "提高心血管、免疫功能",
+      "提高平衡能力"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 9,
+    "type": "多选题",
+    "question": "运动健身内容一般由（）这几部分组成。",
+    "options": [
+      {
+        "letter": "A",
+        "text": "运动强度"
+      },
+      {
+        "letter": "B",
+        "text": "运动频率"
+      },
+      {
+        "letter": "C",
+        "text": "运动场地"
+      },
+      {
+        "letter": "D",
+        "text": "运动方式"
+      },
+      {
+        "letter": "E",
+        "text": "运动时间"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "运动强度",
+      "运动频率",
+      "运动方式",
+      "运动时间"
+    ]
+  },
+  {
+    "chapter": "第九章",
+    "number": 10,
+    "type": "多选题",
+    "question": "在运动健身中，要遵循以下几个原则：（）",
+    "options": [
+      {
+        "letter": "A",
+        "text": "趣味性原则"
+      },
+      {
+        "letter": "B",
+        "text": "动态调整原则"
+      },
+      {
+        "letter": "C",
+        "text": "科学性原则"
+      },
+      {
+        "letter": "D",
+        "text": "安全有效原则"
+      },
+      {
+        "letter": "E",
+        "text": "因人而异原则"
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer_texts": [
+      "趣味性原则",
+      "动态调整原则",
+      "科学性原则",
+      "安全有效原则",
+      "因人而异原则"
+    ]
+  }
+]

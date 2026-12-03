@@ -36,12 +36,15 @@ def monitor_and_advance(
     """
     主监控循环:
     - 每 poll_interval 秒检测视频播放进度
-    - 检测弹窗题目并自动作答
+    - 检测弹窗题目并自动作答（弹窗用 DeepSeek）
+    - 章节测试用本地题库作答
     - 播放完毕自动切换下一集
 
     参数:
         page:     智慧树视频页面
         context:  浏览器 context（用于捕获测试新标签页）
+        page_ds:  DeepSeek 页面（仅用于弹窗随堂练习）
+        use_deepseek: 弹窗随堂练习是否用 DeepSeek
     """
 
     episode = 1
@@ -71,8 +74,6 @@ def monitor_and_advance(
                 log.info("[监控] 检测到测试页面，开始处理...")
                 handle_chapter_test(
                     page, context,
-                    page_ds=page_ds,
-                    use_deepseek=use_deepseek,
                     default_answer=default_answer,
                     auto_answer=auto_answer,
                 )
@@ -178,8 +179,6 @@ def monitor_and_advance(
                 if detect_chapter_test(page):
                     test_ok = handle_chapter_test(
                         page, context,
-                        page_ds=page_ds,
-                        use_deepseek=use_deepseek,
                         default_answer=default_answer,
                         auto_answer=auto_answer,
                     )

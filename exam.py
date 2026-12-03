@@ -1,11 +1,11 @@
-"""智慧树自动播放 - 章节测试处理
+﻿"""智慧树自动播放 - 章节测试处理
 
 智慧树测试页面 DOM 结构（从实际 HTML 提取）:
 - .examPaper_subject  每道题容器（一次只显示一道，其余 display:none）
 - .subject_stem       题干区
 - .subject_num        题号 (1, 2, ...)
 - .subject_type > span 题型 (【判断题】【单选题】【多选题】)
-- .subject_describe   题目文本（closed Shadow DOM，需 JS 提取）
+- .subject_describe   题目文本（closed Shadow DOM，DOM 无法提取，由 API 提供）
 - .subject_node       选项容器
 - .nodeLab            单个选项（可点击）
 - .label              选项内可点击区域
@@ -26,13 +26,149 @@ import logging, time, re
 log = logging.getLogger("zhihuishu")
 
 
+# ═══════════════ HTML 清理 ═══════════════
+
+def _strip_html(text: str) -> str:
+    """去除 HTML 标签和实体，返回纯文本"""
+    if not text:
+        return ""
+    clean = re.sub(r'<[^>]+>', '', text)
+    clean = clean.replace('&nbsp;', ' ').replace('&amp;', '&')
+    clean = clean.replace('&lt;', '<').replace('&gt;', '>')
+    clean = clean.replace('&ensp;', ' ').replace('&emsp;', ' ')
+    return clean.strip()
+
+
+# ═══════════════ API 拦截获取题干 ═══════════════
+
+def _capture_api_questions(page, timeout_ms: int = 15000) -> list[dict] | None:
+    """拦截 doHomework API 响应，提取题目数据。
+
+    智慧树测试页面的 Vue 富文本组件可能因 JS 错误渲染失败，
+    导致 DOM 中 .subject_describe 题干为空。
+    但 doHomework API 响应包含完整的题目数据。
+
+    此函数设置响应监听器后重新加载页面，捕获 API 响应。
+
+    返回题目列表，每题:
+    {
+        "type": "判断题" | "单选题" | "多选题",
+        "question": "题干纯文本（已去 HTML）",
+        "options": [{"id": 123, "content": "选项内容"}],
+    }
+    失败返回 None。
+    """
+    captured = {"questions": None}
+
+    def on_response(response):
+        try:
+            if 'doHomework' in response.url and response.status == 200:
+                json_data = response.json()
+                exam_base = json_data.get("rt", {}).get("examBase", {})
+                parts = exam_base.get("workExamParts", [])
+                questions = []
+                for part in parts:
+                    for q in part.get("questionDtos", []):
+                        q_type = q.get("questionType", {}).get("name", "")
+                        q_text = _strip_html(q.get("name", ""))
+                        opts = []
+                        for o in q.get("questionOptions", []):
+                            opts.append({
+                                "id": o.get("id"),
+                                "content": _strip_html(o.get("content", "")),
+                            })
+                        questions.append({
+                            "type": q_type,
+                            "question": q_text,
+                            "options": opts,
+                        })
+                if questions:
+                    captured["questions"] = questions
+        except Exception:
+            pass
+
+    page.on("response", on_response)
+
+    try:
+        page.reload(wait_until="domcontentloaded", timeout=timeout_ms)
+        page.wait_for_timeout(4000)
+    except Exception as e:
+        log.debug("[测试] API 拦截 reload 异常: %s", e)
+
+    page.remove_listener("response", on_response)
+
+    result = captured["questions"]
+    if result:
+        log.info("[测试] API 拦截成功，获取 %d 道题", len(result))
+        for i, q in enumerate(result):
+            log.info(
+                "[测试] API 题目 %d: [%s] %s (选项: %s)",
+                i + 1, q["type"], q["question"][:50],
+                ", ".join(f"{o['content'][:15]}" for o in q["options"]),
+            )
+        return result
+
+    log.warning("[测试] API 拦截未捕获到题目数据")
+    return None
+
+
 # ═══════════════ 测试入口检测 ═══════════════
 
 def find_test_entry(page):
-    """在侧边栏找到可点击的章节测试入口（.test-box），返回 locator 或 None"""
+    """在侧边栏找到当前播放视频之后的下一个章节测试入口（.test-box）。
+
+    智慧树侧边栏中视频和测试按顺序排列，当前播放的视频带有 active/current 标记。
+    此函数找到当前 active 视频之后的第一个 .test-box，而非侧边栏中第一个测试。
+    """
     try:
         test_boxes = page.locator(".test-box")
-        for i in range(test_boxes.count()):
+        count = test_boxes.count()
+        if count == 0:
+            return None
+
+        # 用 JS 找到当前 active 视频之后的第一个 .test-box 索引
+        idx = page.evaluate("""() => {
+            const testBoxes = Array.from(document.querySelectorAll('.test-box'));
+            if (testBoxes.length === 0) return -1;
+
+            // 找到当前播放/激活的视频项
+            const activeSelectors = [
+                '.section.active',
+                '[class*="section"][class*="active"]',
+                '[class*="current"]',
+                'li.active',
+                '.active',
+            ];
+            let activeEl = null;
+            for (const sel of activeSelectors) {
+                activeEl = document.querySelector(sel);
+                if (activeEl) break;
+            }
+
+            // 没有激活项 → 回退到第一个
+            if (!activeEl) return 0;
+
+            // 找到 active 元素之后的第一个 .test-box（DOM 顺序）
+            for (let i = 0; i < testBoxes.length; i++) {
+                if (activeEl.compareDocumentPosition(testBoxes[i]) & Node.DOCUMENT_POSITION_FOLLOWING) {
+                    return i;
+                }
+            }
+
+            // active 之后没有测试 → 回退到第一个
+            return 0;
+        }""")
+
+        if idx is not None and idx >= 0 and idx < count:
+            box = test_boxes.nth(idx)
+            try:
+                if box.is_visible():
+                    return box
+            except Exception:
+                pass
+
+        # 兜底：第一个可见的 .test-box
+        for i in range(count):
             box = test_boxes.nth(i)
             try:
                 if box.is_visible():
@@ -132,78 +268,6 @@ def is_exam_page(page) -> bool:
     return False
 
 
-# ═══════════════ 题目文本提取（Shadow DOM）═════════════════
-
-def _extract_question_text(subject_el) -> str:
-    """从 .examPaper_subject 元素中提取题目文本。
-
-    题目文本在 .subject_describe 内，使用 closed Shadow DOM:
-    <template shadowrootmode="closed"><span>题目文本</span></template>
-
-    策略：
-    1. 先尝试 inner_text()（Playwright 可能已支持 Shadow DOM 穿透）
-    2. 若为空，用 JS 从 shadowRoot 提取
-    3. 兜底：从父容器文本中减去选项文本
-    """
-    # 方式1: 直接 inner_text
-    try:
-        desc = subject_el.locator(".subject_describe")
-        if desc.count() > 0:
-            text = desc.first.inner_text().strip()
-            if text and len(text) > 1:
-                return text
-    except Exception:
-        pass
-
-    # 方式2: JS 提取 Shadow DOM 内容
-    try:
-        text = subject_el.evaluate("""el => {
-            const desc = el.querySelector('.subject_describe');
-            if (!desc) return '';
-            // 尝试穿透 closed shadow DOM
-            const templates = desc.querySelectorAll('template');
-            for (const tpl of templates) {
-                // closed shadow root 可能挂载在父元素上
-                const parent = tpl.parentElement;
-                if (parent && parent.shadowRoot) {
-                    return parent.shadowRoot.textContent.trim();
-                }
-            }
-            // 遍历 desc 下所有带 shadowRoot 的元素
-            const allEls = desc.querySelectorAll('*');
-            for (const e of allEls) {
-                if (e.shadowRoot) {
-                    const t = e.shadowRoot.textContent.trim();
-                    if (t) return t;
-                }
-            }
-            // 兜底：取 desc 的 textContent（可能包含 Shadow DOM 内容）
-            const fullText = desc.textContent.trim();
-            return fullText;
-        }""")
-        if text and len(text) > 1:
-            return text
-    except Exception as e:
-        log.debug("[测试] JS 提取 Shadow DOM 失败: %s", e)
-
-    # 方式3: 从整个题干区文本中减去题型和题号
-    try:
-        stem = subject_el.locator(".subject_stem")
-        if stem.count() > 0:
-            full_text = stem.first.inner_text().strip()
-            # 移除题型标记和题号
-            cleaned = re.sub(r'【[^】]+】', '', full_text)
-            cleaned = re.sub(r'^\d+\.?\s*', '', cleaned)
-            cleaned = re.sub(r'\(\d+分\)', '', cleaned)
-            cleaned = cleaned.strip()
-            if cleaned and len(cleaned) > 1:
-                return cleaned
-    except Exception:
-        pass
-
-    return ""
-
-
 # ═══════════════ 单题解析 ═══════════════
 
 def _parse_one_question(subject_el) -> dict | None:
@@ -228,8 +292,6 @@ def _parse_one_question(subject_el) -> dict | None:
         elif "单选题" in type_text:
             quiz_type = "单选题"
 
-        # ── 提取题目文本 ──
-        question_text = _extract_question_text(subject_el)
 
         # ── 提取选项 ──
         options = []
@@ -261,12 +323,12 @@ def _parse_one_question(subject_el) -> dict | None:
                     log.debug("[测试] 解析选项 %d 异常: %s", i, e)
                     continue
 
-        if not question_text and not options:
+        if not options:
             return None
 
         return {
             "type": quiz_type,
-            "question": question_text,
+            "question": "",  # 题干由 API 提供
             "options": options,
         }
 
@@ -277,11 +339,16 @@ def _parse_one_question(subject_el) -> dict | None:
 
 # ═══════════════ 全部题目解析 ═══════════════
 
-def parse_exam_questions(page) -> list[dict]:
+def parse_exam_questions(page, api_questions: list[dict] | None = None) -> list[dict]:
     """解析测试页面所有题目（包括隐藏的），返回题目列表。
 
     智慧树测试页面一次只显示一道题，其余 display:none，
     但 DOM 中所有题目都存在，可直接遍历 .examPaper_subject。
+
+    参数:
+        api_questions: 从 doHomework API 拦截的题目数据。
+            如果提供，用 API 的题干文本补充 DOM 中为空的题干。
+            （Vue 富文本组件渲染失败时 .subject_describe 为空）
     """
     questions = []
     try:
@@ -294,6 +361,16 @@ def parse_exam_questions(page) -> list[dict]:
             q = _parse_one_question(subject)
             if q:
                 q["index"] = i  # 记录在 DOM 中的位置
+
+                # ── 如果 DOM 题干为空，用 API 数据补充 ──
+                if not q["question"] and api_questions and i < len(api_questions):
+                    api_q = api_questions[i]
+                    q["question"] = api_q.get("question", "")
+                    # 如果 API 题型更准确也更新
+                    if api_q.get("type"):
+                        q["type"] = api_q["type"]
+                    log.info("[测试] 题目 %d 题干从 API 补充", i + 1)
+
                 questions.append(q)
                 log.info(
                     "[测试] 题目 %d: [%s] %s (选项: %s)",
@@ -393,28 +470,36 @@ def _select_answer(page, subject_el, answer_letters: list[str], quiz_type: str) 
 
 # ═══════════════ DeepSeek 答题 ═══════════════
 
-def _get_answer_from_deepseek(page_ds, quiz: dict, available_letters: list, default: str = "A") -> list[str]:
-    """通过 DeepSeek 网页获取答案，失败则返回默认答案列表。"""
-    try:
-        from deepseek import build_prompt, send_to_deepseek, extract_answer_letters
+def _get_answer_from_bank(quiz: dict, available_letters: list) -> list[str] | None:
+    """从本地题库查找答案。
 
-        prompt = build_prompt(quiz)
-        log.info("[测试] 发送题目给 DeepSeek...")
-        reply = send_to_deepseek(page_ds, prompt)
+    实际测试的选项顺序是随机的，所以通过题干内容匹配题库原题，
+    再用题库答案的选项内容去匹配实际测试的选项字母。
 
-        if reply:
-            letters = extract_answer_letters(reply, available_letters)
-            if letters:
-                log.info("[测试] DeepSeek 返回答案: %s", "/".join(letters))
-                return letters
-            else:
-                log.warning("[测试] 无法从 DeepSeek 回答中提取答案字母，使用默认 %s", default)
-        else:
-            log.warning("[测试] DeepSeek 未返回回答，使用默认答案 %s", default)
-    except Exception as e:
-        log.warning("[测试] DeepSeek 对接异常: %s，使用默认答案 %s", e, default)
+    找到 → 返回答案字母列表（如 ["A"] 或 ["A", "C", "D"]）。
+    未找到 → 返回 None，调用方应跳过该题不填，并停止后续答题。
+    """
+    from answer_bank import find_answer
 
-    return [default.upper().strip()]
+    result = find_answer(
+        quiz.get("question", ""),
+        quiz.get("options", []),
+        quiz.get("type", ""),
+    )
+    if result:
+        log.info("[测试] 题库返回答案: %s", "/".join(result))
+        return result
+
+    # 题库未命中 → 🔴 终止程序，让用户手动处理
+    log.error(
+        "❌ 题库未找到答案，停止答题！\n"
+        "    题目: %s\n"
+        "    选项: %s\n"
+        "    请手动作答后重新运行脚本。",
+        quiz.get("question", "")[:100],
+        [(o["letter"], o["text"][:20]) for o in quiz.get("options", [])],
+    )
+    return None
 
 
 # ═══════════════ 答题卡导航 ═══════════════
@@ -525,8 +610,6 @@ def _handle_confirm_dialog(page):
 def answer_exam_questions(
     page,
     questions: list[dict],
-    page_ds=None,
-    use_deepseek: bool = False,
     default_answer: str = "A",
 ) -> int:
     """
@@ -552,13 +635,22 @@ def answer_exam_questions(
             _click_answer_card_item(page, question_num)
             page.wait_for_timeout(500)
 
-        # ── 重新解析当前可见题目 ──
+        # ── 重新解析当前可见题目（获取最新的选项字母）──
+        # 题干来自 API，DOM 仅提供选项字母
+        original_question = q.get("question", "")
+        original_type = q.get("type", "")
         try:
             visible_subject = _get_visible_subject(page)
             current_q = _parse_one_question(visible_subject)
             if current_q:
+                # 用 DOM 刷新选项（字母可能因导航变化）
                 q = current_q
                 q["index"] = q_idx
+                # 如果 DOM 题干为空，恢复原始题干（来自 API）
+                if not q.get("question"):
+                    q["question"] = original_question
+                if not q.get("type"):
+                    q["type"] = original_type
         except Exception:
             pass
 
@@ -569,13 +661,12 @@ def answer_exam_questions(
             _click_next_question(page)
             continue
 
-        if use_deepseek and page_ds:
-            answer_letters = _get_answer_from_deepseek(
-                page_ds, q, available_letters, default_answer,
-            )
-        else:
-            answer_letters = [default_answer.upper().strip()]
-            log.info("[测试] 使用默认答案: %s", answer_letters[0])
+        answer_letters = _get_answer_from_bank(q, available_letters)
+
+        # ── 题库未命中 → 不填答案，停止答题（log.error 已触发终止）──
+        if answer_letters is None:
+            log.warning("[测试] 第 %d 题未填答案，停止后续答题", question_num)
+            return answered
 
         # ── 选择答案 ──
         try:
@@ -595,7 +686,7 @@ def answer_exam_questions(
 
 # ═══════════════ 完整测试流程 ═══════════════
 
-def handle_chapter_test(page, context, page_ds=None, use_deepseek: bool = False, default_answer: str = "A", auto_answer: bool = True) -> bool:
+def handle_chapter_test(page, context, default_answer: str = "A", auto_answer: bool = True) -> bool:
     """处理章节测试的完整流程：
 
     1. 在视频页(page)上点击测试入口
@@ -606,9 +697,7 @@ def handle_chapter_test(page, context, page_ds=None, use_deepseek: bool = False,
     参数:
         page:     视频页面（智慧树主页面）
         context:  浏览器 context（用于捕获新标签页）
-        page_ds:  DeepSeek 页面
-        use_deepseek: 是否使用 DeepSeek
-        default_answer: 默认答案
+        default_answer: 默认答案（题库未命中时兜底）
         auto_answer: 是否自动作答
 
     返回 True 表示成功处理了测试。
@@ -633,8 +722,11 @@ def handle_chapter_test(page, context, page_ds=None, use_deepseek: bool = False,
     else:
         log.info("[测试] 未检测到标准测试页面标记，尝试直接解析题目...")
 
-    # ── 2. 在测试页面上解析所有题目 ──
-    questions = parse_exam_questions(exam_page)
+    # ── 1.5 拦截 doHomework API 获取题干（DOM 题干可能渲染失败）──
+    api_questions = _capture_api_questions(exam_page)
+
+    # ── 2. 在测试页面上解析所有题目（合并 API 题干 + DOM 选项）──
+    questions = parse_exam_questions(exam_page, api_questions=api_questions)
     if not questions:
         log.warning("[测试] 未找到任何题目，关闭测试标签页")
         try:
@@ -657,8 +749,6 @@ def handle_chapter_test(page, context, page_ds=None, use_deepseek: bool = False,
 
     answered = answer_exam_questions(
         exam_page, questions,
-        page_ds=page_ds,
-        use_deepseek=use_deepseek,
         default_answer=default_answer,
     )
     log.info("[测试] 已作答 %d/%d 题", answered, len(questions))
